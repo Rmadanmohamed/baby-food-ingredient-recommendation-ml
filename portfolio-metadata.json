@@ -1,0 +1,13 @@
+{
+  "repo": "baby-food-ingredient-recommendation-ml",
+  "title": "Baby Food Ingredient Recommendation ML",
+  "category": "AI-ML-Projects",
+  "description": "A recommendation and classification notebook suite for baby food ingredient data using feature selection, classical ML, and tabular deep learning.",
+  "topics": [
+    "recommendation-system",
+    "machine-learning",
+    "tabnet",
+    "pytorch",
+    "nutrition"
+  ]
+}
